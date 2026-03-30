@@ -1,0 +1,32 @@
+# --- Environment & Secrets ---
+.env 
+**/.env
+.venv/
+env/
+venv/
+*.log
+
+# --- Python / AI Specific ---
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# --- Large Datasets (Don't push these to GitHub!) ---
+data/raw/
+data/processed/
+*.csv
+*.h5
+*.pkl
+*.models/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- DevOps / Tools ---
+.terraform/
+.aws/
+dist/
+build/
+kepler/
